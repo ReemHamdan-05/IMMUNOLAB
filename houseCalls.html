@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>House Calls Services</title>
+    <style>
+        body {
+            background-image: linear-gradient(rgba(255, 255, 255, 0.3),
+                    rgba(255, 255, 255, 0.3)), url(imgs/download.jpg);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-attachment: fixed;
+            background-size: cover;
+        }
+
+        #form1 {
+            background-color:hsla(207, 46%, 78%, 0.5); ;
+            border: #0b0c0c solid 3px;
+            border-radius: 20px;
+            margin-left: 500px;
+            margin-top: 70px;
+            width: 400px;
+            margin-bottom: 100px;}
+          
+        #submit{
+            width: 120px;
+            height: 40px;
+            border:2px solid black;
+            border-radius: 10px;
+            font-size: 20px;
+margin-left: 130px;
+        } 
+        #submit:hover{
+              background-color: #a2b0b5;
+        }
+        .inptlabels{
+            border-radius: 8px;
+            border-color: #0b0c0c;
+
+        }
+          #undo button{
+            margin-left: 30px;
+            width: 120px;
+            height: 80px;
+            padding: auto;
+            border:black 2px solid;
+            border-radius: 90px;
+            font-size: 20px ;
+          }
+          #undo button:hover{
+            background-color: #30bcf3;
+             zoom: calc(1.1);
+          }
+
+    </style>
+</head>
+
+<body>
+ <div id="undo"><a href="Services.html"><button>BACK</button></a></div>
+
+    <fieldset id="form1">
+        <legend><h2>House Calls Services</h2></legend>
+        <div id="inputform">
+            <form>
+                <label for="name">Name :</label>
+                <input class="inptlabels" required id="name" type="text">
+                <br><br>
+                <label for="age">Age :</label>
+                <input class="inptlabels" required id="age" type="number">
+                <br><br><br>
+                <label>Phone Number :</label>
+                <input class="inptlabels" required type="tel">
+                <br><br><br>
+                <label>Visit You In:</label>
+                <input class="inptlabels" required type="date">
+                <br><br><br>
+                <label>Gender:</label><br>
+                <input class="inptlabels" name="gender" type="radio">
+                <label>Male</label>
+                <input  class="inptlabels"name="gender" type="radio">
+                <label>Female</label><br><br><br>
+                <label>The blood test :</label>
+               <br>
+                <input  class="inptlabels"type="checkbox" name="blood"><label>فحص التعب و الإرهاق</label><br>
+                <input type="checkbox" name="blood"><label>فحص السكري </label>
+                <input type="checkbox" name="blood"><label>فحص الضغط</label><br>
+                <input type="checkbox" name="blood"><label>فحص تساقط الشعر</label>
+                <input type="checkbox" name="blood"><label>فحص العظام و المفاصل</label><br>
+                <input type="checkbox" name="blood"><label>فقر الدم</label>
+                <input type="checkbox" name="blood"><label>فحص النضارة(نساء)</label><br>
+                <input type="checkbox" name="blood"><label>فحص النضارة(رجال)</label>
+                <input type="checkbox" name="blood"><label> مخزون الحديد</label><br>
+                <input type="checkbox" name="blood"><label>فحص شامل </label>
+                <br><br><br>
+                <label > Address:</label><br>
+                <textarea class="inptlabels" placeholder="please write your Address"></textarea> <br><br>
+                <label>Another :</label><br>
+                <textarea class="inptlabels" placeholder="write here.."></textarea>
+                <br><br><br>
+
+                <input id="submit" type="submit" value="Done">
+            </form>
+        </div>
+    </fieldset>
+</body>
+
+</html>

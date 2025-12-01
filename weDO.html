@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lab Equipment</title>
+    <style>
+          body{background: #4a8585;
+background: linear-gradient(1009deg,rgb(111, 150, 155)  44%, rgb(151, 210, 210) 70%, rgba(169, 214, 214, 1) 77%, rgba(129, 163, 163, 0) 100%, rgba(253, 29, 29, 1) 100%, rgba(252, 176, 69, 1) 100%);
+      }  
+ .header {
+            display: flex;
+            align-items: center;  
+           background-color: white;
+            padding: 10px;
+            border-radius: 30px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            
+        }
+         .dropdown {
+            position: relative;
+            display: inline-block;
+            width: 200px;
+        }
+        .dropbtn {
+            padding: 20px;
+            border: none;
+           outline:none;
+            cursor: pointer;
+            width: 100%;
+            text-align: right;
+            font-size: 16px;}
+        .dropbtn::after {
+            content: "▼";
+            float: left;
+            margin-left: 10px;
+            transition: transform 0.3s;
+        }
+                
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background: #fff;
+            width: 100%;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+            border-radius: 5px;
+            z-index: 1;
+            margin-top: 5px;
+        }
+        
+        .dropdown-content a {
+            display: block;
+            padding: 12px;
+            text-decoration: none;
+            color: #333;
+            transition:  0.3s;
+        }
+        
+        .dropdown-content a:hover {
+            background: #e9f7fe;
+        }
+        
+        .dropdown.active .dropdown-content {
+            display: block;
+        } 
+         button{
+            margin-left: 30px;
+            border:none;
+            outline: none;
+            background-color: white;
+            font-size: 16px;
+             font-weight: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            margin-top:4px;
+            margin-left: 40px;
+
+        }
+            button::after {
+            content: " ✔";
+            color: rgb(39, 142, 206);
+            font-size: 13px;
+        }
+        
+        #logo {
+            width: 100px;
+            height: auto;
+        }
+        .links {
+             display: flex;
+            gap: 1px;
+            list-style: none;
+            padding: 0;
+            margin-left: 90px;
+            
+        }
+        
+        .links a {
+            text-decoration: none;
+            color:black;
+            font-weight: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 5px 10px;
+            border-radius: 5px;
+         
+        }
+        
+        .links a:hover {
+            color: rgb(39, 142, 206);
+            zoom: calc(1.2);
+        }
+        
+        .links a::after { 
+            content: " ✔";
+            color: rgb(39, 142, 206);
+            font-size: 13px;
+        }
+   #login{
+     text-decoration: none;
+    border:2px solid black;
+    float: right;
+   margin-left: 450px;
+    color:black;
+    font-size: larger;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+     border-radius: 20px;
+     padding:13px;
+     padding-left: 20px;
+     padding-right: 20px;
+   }
+   #login:hover{
+    background-color: rgb(124, 187, 226);
+     
+   }
+    .loading-screen {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+        }
+         .loading-screen img{
+            width: 300px;
+            animation: wave 5s  ease-in-out infinite;
+            transform-origin: center;
+         }
+         @keyframes wave {
+            0%, 100% { 
+                transform: scale(1) rotate(0deg); 
+            }
+            25% { 
+                transform: scale(1.15) ; 
+            }
+            50% { 
+                transform: scale(1) rotate(-2deg); 
+            }
+            75% { 
+                transform: scale(1.05) rotate(2deg); 
+            }}
+             #divv{  
+    display: flex;
+           float: left;
+     font-family: Georgia, 'Times New Roman', Times, serif;
+     font-size: 35px;
+         margin-left: 20px;
+        
+          }
+      
+ <!--page-->
+
+   .iimgwith{
+    display: flex;
+    float: left;
+    margin-bottom: 200px;
+   }
+          .iimg{
+            display: flex;
+            width: 500px;
+            height: 300px;
+            border:4px solid #4a8585;
+            border-radius: 20px;
+        margin-top:130px;
+        margin-left: 70px;
+          }
+          .text{
+            margin-left: 800px;
+            margin-bottom: 8px;
+            position: relative;
+            top:-290px;
+          }
+          .textsh{
+            display: block;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            font-size: 30px;
+            margin-bottom: 2px;
+          }
+          .textlo{
+    display: none;
+          }
+
+          .readmore{
+            width: 200px;
+            height: 30px;
+            background-color: black;
+            color:white;
+            border:none;
+            padding:5px 10px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-left: 5px;
+          }
+          .textlo2{
+    display: none;
+          }
+          .textsh2{
+            display: block;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            font-size: 30px;
+            margin-bottom: 2px;
+          }
+          .readmore2{
+            width: 200px;
+            height: 30px;
+            background-color: black;
+            color:white;
+            border:none;
+            padding:5px 10px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-left: 5px;
+          }
+           .textlo3{
+    display: none;
+          }
+          .textsh3{
+            display: block;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            font-size: 30px;
+            margin-bottom: 2px;
+          }
+          .readmore3{
+            width: 200px;
+            height: 30px;
+            background-color: black;
+            color:white;
+            border:none;
+            padding:5px 10px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-left: 5px;
+          }
+           .textlo4{
+    display: none;
+          }
+          .textsh4{
+            display: block;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            font-size: 30px;
+            margin-bottom: 2px;
+          }
+          .readmore4{
+            width: 200px;
+            height: 30px;
+            background-color: black;
+            color:white;
+            border:none;
+            padding:5px 10px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-left: 5px;
+          }
+           .textlo5{
+    display: none;
+          }
+          .textsh5{
+            display: block;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            font-size: 30px;
+            margin-bottom: 2px;
+          }
+          .readmore5{
+            width: 200px;
+            height: 30px;
+            background-color: black;
+            color:white;
+            border:none;
+            padding:5px 10px;
+            cursor: pointer;
+            margin-top: 10px;
+            margin-left: 5px;
+          }
+          .text pre{
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+          }
+           #footer{
+            display: flex;
+            float: left;
+            width: 1503px;
+         font-size: 16px;
+         font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+         color: #4a8585;
+            height: 200px;
+            background-color: white;
+            margin-top: 80px;
+            margin-left: 0px;
+            margin-right: 0px; 
+        }
+        #footer img{
+              width: 200px;
+              margin-left: 940px ; 
+                }
+    </style>
+</head>
+<body>
+     <!--the head-->
+    <div class="header">
+        <img id="logo" src="imgs/logo.jpg">
+        <ul class="links">
+        <li><a class="ull" href="FirstPage.html">Home</a></li>
+        <div class="dropdown" id="aboutDropdown">
+            <button class="droptn">About Us ▼</button>
+            <div class="dropdown-content">
+                <a class="ull" href="AboutUs.html">Who We Are</a>
+               <a class="ull" href="weDO.html">Lab Equipment</a>
+                </div></div>
+        <li><a class="ull" href="Services.html">Services</a></li>
+         <li><a class="ull" href="contact.html">Contact Us</a></li>
+         <li><a class="ull" href="Loacation.html">location</a></li>
+           <li><a class="ull" href="another.html">Another</a></li>
+    </ul>
+     <!--log IN-->
+     <a clase="ull" target="_blank" href="login.html" id="login">LogIn</a>
+    </div>
+  <!--loading-->   
+     <div id="loading" class="loading-screen" style="display: none;">
+      <img src="imgs/logo.jpg">
+    </div>
+    <!--loading-->       
+    <script>
+      
+        document.querySelectorAll('.ull').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetUrl = this.getAttribute('href');
+                
+                document.getElementById('loading').style.display = 'flex';
+                
+                setTimeout(() => {
+                    window.location.href = targetUrl;
+                }, 1000);
+            });
+        });
+    </script>
+      <!--drop-->
+  <script>
+        const dropdown = document.getElementById("aboutDropdown");
+        
+        dropdown.addEventListener("click", function() {
+            this.classList.toggle("active");
+        });
+        document.addEventListener("click", function(e) {
+            if (!dropdown.contains(e.target)) {
+                dropdown.classList.remove("active");
+            }
+        });
+              </script>
+    
+     <!--do-->
+     <div id="divv"><p>What We Do :</p></div>
+      <!--body-->
+      <div class="imgwith">
+      <img class="iimg" src="imgs/number1.jpg">
+      <div class="text">
+      <p class="textsh">Quo-Lab</p>
+<pre class="textlo">The **Quo-Lab** is a portable **Point-of-Care Testing (POCT)** device designed 
+    to perform basic blood tests quickly and accurately in clinics or settings
+     outside central laboratories.  
+---<br>
+### **Key Features of Quo-Lab:**
+1. **Rapid Results**: Provides readings within minutes (e.g., hemoglobin, glucose,
+ cholesterol).  
+2. **User-Friendly**: Requires no specialized technician, making it ideal for small clinics
+ or remote areas.  
+3. **Compact Size**: Lightweight and easy to transport.  
+4. **Minimal Blood Sample**: Requires only a small finger-prick sample (similar to
+ home glucose monitors).  
+
+---
+
+### **Common Tests Performed:**
+- Blood Glucose  
+- Hemoglobin (Hb)  
+- Cholesterol  
+- Kidney Function (Creatinine)  
+-</pre>
+      <button class="readmore">click here..</button>
+    </div>
+    </div><hr color="black" size="3PX">
+    <!---->
+    <script>
+        document.querySelector('.readmore').addEventListener('click', function() {
+    const fullText = document.querySelector('.textlo');
+    const btn = this;
+    if (fullText.style.display === 'none') {
+        fullText.style.display = 'block';
+        btn.textContent = ' shorter';
+    } else {
+        fullText.style.display = 'none';
+        btn.textContent = ' Read More';
+    }
+});
+    </script>
+     <!--number 2-->
+     <div class="imgwith">
+      <img class="iimg" src="imgs/number2.jpg" style="width: 600px;">
+      <div class="text">
+      <p class="textsh2">ACCENT200</p>
+      <pre class="textlo2">  
+**ACCENT200 Medical Analyzer**
+
+The **ACCENT200** is an **automated clinical chemistry analyzer** 
+designed for medical laboratories to perform comprehensive **blood chemistry 
+tests** with high precision and efficiency.
+
+---
+
+### **Key Applications of ACCENT200:**
+1. **Routine Blood Tests:**
+   - Glucose
+   - Cholesterol
+   - Liver function (ALT/AST)
+   - Kidney function (Creatinine, Urea)
+   - Electrolytes
+
+2. **Specialized Tests:**
+   - Proteins
+   - Enzymes
+   - Lipids
+
+---
+
+### **Key Features:**
+✔ **High Capacity:** Processes **200 tests/hour**  
+✔ **Full Automation:** Minimizes human intervention and errors  
+✔ **User-Friendly Interface:** Touchscreen with intuitive software  
+✔ **Multi-Testing Capability:** Runs multiple tests from a single sample  
+✔ **Quality Control:** Automatic detection of unsuitable samples
+
+      </pre>
+      <button class="readmore2">click here..</button>
+    </div>
+    </div><hr color="black" size="3PX">
+    <script>
+        document.querySelector('.readmore2').addEventListener('click', function() {
+    const fullText = document.querySelector('.textlo2');
+    const btn = this;
+    if (fullText.style.display === 'none') {
+        fullText.style.display = 'block';
+        btn.textContent = ' shorter';
+    } else {
+        fullText.style.display = 'none';
+        btn.textContent = ' Read More';
+    }
+});
+    </script>
+     <!--number 3-->
+     <div class="imgwith">
+      <img class="iimg" src="imgs/number3.jpg" style="width: 700px;">
+      <div class="text">
+      <p class="textsh3">Rayto</p>
+      <pre class="textlo3">
+**Main Types of RAYTO Devices**  
+1. **Biochemistry Analyzers**  
+   - Models: **Rayto RT-9000**, **RT-1904C**  
+   - Tests: Glucose, cholesterol, liver/kidney enzymes, etc.  
+
+2. **Hematology Analyzers**  
+   - Model: **Rayto RT-7600**  
+   - Performs CBC (complete blood count), including hemoglobin,
+    WBC, and RBC analysis.  
+
+3. **Coagulation Analyzers**  
+   - Model: **Rayto RT-6000**  
+   - Measures clotting time (PT, APTT) for patients with bleeding 
+   or thrombosis disorders.  
+
+4. **Immunoassay Analyzers**  
+   - Model: **Rayto RT-6100**  
+   - Detects hormones (e.g., TSH) and antibodies (e.g., HCV).  
+
+---
+
+### **Key Features of RAYTO Devices**  
+✔ **High Accuracy** – Certified (CE, ISO) for reliable results.  
+✔ **User-Friendly** – Touchscreen interface with intuitive software.  
+✔ **Cost-Effective** – More affordable than European brands
+ (e.g., Roche, Siemens).  
+✔ **Low Maintenance** – Easily accessible spare parts.
+
+      </pre>
+      <button class="readmore3">click here..</button>
+    </div>
+    </div><hr color="black" size="3PX">
+    <script>
+        document.querySelector('.readmore3').addEventListener('click', function() {
+    const fullText = document.querySelector('.textlo3');
+    const btn = this;
+    
+    if (fullText.style.display === 'none') {
+        fullText.style.display = 'block';
+        btn.textContent = ' shorter';
+    } else {
+        fullText.style.display = 'none';
+        btn.textContent = ' Read More';
+    }
+});
+    </script>
+     <!--number 4-->
+     <div class="imgwith">
+      <img class="iimg" src="imgs/number4.jpg" style="width: 700px;">
+      <div class="text">
+      <p class="textsh4">SYSMEX</p>
+      <pre class="textlo4">
+**SYSMEX** is a leading Japanese brand specializing in **medical laboratory
+ equipment**, particularly for **blood analysis and cellular biology**.
+  Established in 1968, the company is globally recognized for its reliable
+   and precise diagnostic devices.  
+
+---
+
+### **Key SYSMEX Devices and Their Applications**  
+
+#### 1. **Hematology Analyzers**  
+   - **Popular Models:**  
+     - *SYSMEX XN-Series* (e.g., **XN-550**, **XN-1000**)  
+     - *SYSMEX KX-21* (for basic testing).  
+   - **Function:**  
+     Performs **Complete Blood Count (CBC)**, including:  
+     - Red/white blood cell and platelet counts.  
+     - Hemoglobin levels and RBC indices (MCV, MCH).  
+     - Detection of disorders like **anemia** or **leukemia**.  
+
+#### 2. **Coagulation Analyzers**  
+   - **Models:** *CS-2500*, *CN-6000*.  
+   - **Function:**  
+     - Measures clotting time (**PT**, **APTT**) for patients with bleeding 
+     or clotting disorders.  
+     - Monitors blood-thinning medications (e.g., warfarin).  
+
+#### 3. **Urinalysis Analyzers**  
+   - **Models:** *UF-5000*, *UC-3500*.  
+   - **Function:**  
+     - Chemical urine analysis (glucose, protein, blood).  
+     - Detects elements like **white blood cells** or **bacteria**.  
+
+#### 4. **Molecular Biology & Immunology Analyzers**  
+   - **Models:** *HISCL-5000*, *HPIAS-1000*.  
+   - **Function:**  
+     - Detects viruses (e.g., **hepatitis**, **HIV**).  
+     - Immunoassays (antibody testing).  
+
+---
+
+### **Advantages of SYSMEX Devices**  
+✔ **High Accuracy** – Complies with **ISO and FDA** standards.  
+✔ **Rapid Processing** – Some models handle **150 samples/hour**.  
+✔ **Seamless Integration** – Connects with **LIS/HIS** systems for 
+automated data transfer.  
+✔ **Advanced Technology** – Features like *optical flow cytometry* and 
+*automatic cell classification*.  
+
+---
+
+### **Where Are They Used?**  
+- **Large Hospitals** (e.g., university hospital labs).  
+- **Research Centers** (cancer/blood disorder studies).  
+- **Reference Laboratories** (complex testing).  
+    </pre>
+      <button class="readmore4">click here..</button>
+    </div>
+    </div><hr color="black" size="3PX">
+    <script>
+        document.querySelector('.readmore4').addEventListener('click', function() {
+    const fullText = document.querySelector('.textlo4');
+    const btn = this;
+    
+    if (fullText.style.display === 'none') {
+        fullText.style.display = 'block';
+        btn.textContent = ' shorter';
+    } else {
+        fullText.style.display = 'none';
+        btn.textContent = ' Read More';
+    }
+});
+    </script>
+     <!--number 5-->
+     <div class="imgwith">
+      <img class="iimg" src="imgs/number5.jpg" style="height:500px;">
+      <div class="text">
+      <p class="textsh5">Hipro</p>
+      <pre class="textlo5">
+**Hipro** is a brand of medical laboratory equipment designed for small
+ to medium-sized labs. These analyzers offer cost-effective solutions for
+  basic diagnostic testing while maintaining reasonable accuracy levels.  
+---
+### **Primary Uses of Hipro Devices**  
+
+Hipro analyzers are commonly used for:  
+
+1. **Routine Blood Tests**  
+   - Complete Blood Count (CBC) analysis  
+   - Hemoglobin level measurement  
+   - White and red blood cell counts  
+
+2. **Biochemistry Testing**  
+   - Glucose level testing  
+   - Kidney function tests (Creatinine, Urea)  
+   - Liver enzyme tests (ALT, AST)  
+
+3. **Coagulation Studies**  
+   - Prothrombin Time (PT)  
+   - Activated Partial Thromboplastin Time (APTT)  
+---
+### **When to Use Hipro Analyzers?**  
+
+Hipro devices are ideal for:  
+- **Small private clinics** with limited budgets  
+- **Primary healthcare centers** performing basic diagnostics  
+- **Startup laboratories** needing affordable equipment  
+- **Mobile medical units** requiring portable solutions  
+
+---
+
+### **Key Advantages**  
+✔ Affordable pricing compared to European/Japanese brands  
+✔ User-friendly interfaces suitable for technicians with basic training  
+✔ Compact size perfect for space-constrained labs  
+✔ Fast results (typically within minutes)  
+
+---
+
+### **Limitations to Consider**  
+✖ Slightly lower accuracy than premium brands (e.g., Sysmex)  
+✖ Limited after-sales service in some regions  
+✖ Shorter lifespan compared to high-end devices  
+
+---
+
+### **Purchasing Recommendations**  
+1. Verify technical support availability in your area  
+2. Compare newer and older models for feature upgrades  
+3. Request a live demonstration before purchase  
+4. Ensure easy availability of consumables  
+      </pre>
+      <button class="readmore5">click here..</button>
+    </div>
+    </div>
+    <script>
+        document.querySelector('.readmore5').addEventListener('click', function() {
+    const fullText = document.querySelector('.textlo5');
+    const btn = this;
+    
+    if (fullText.style.display === 'none') {
+        fullText.style.display = 'block';
+        btn.textContent = ' shorter';
+    } else {
+        fullText.style.display = 'none';
+        btn.textContent = ' Read More';
+    }
+});
+    </script>
+    
+     <div id="footer">
+         <pre>
+
+
+            lab number:07 7581 8385
+
+               Our Location :
+           - Amman-Jawa St. 
+           - Next to Al Rahman Clinics.
+         </pre>
+         <img src="imgs/logo.jpg">
+     </div>
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FAQ</title>
+    <style>
+         body{background: #4a8585;
+background: linear-gradient(1009deg,rgb(111, 150, 155)  44%, rgb(151, 210, 210) 70%, rgba(169, 214, 214, 1) 77%, rgba(129, 163, 163, 0) 100%, rgba(253, 29, 29, 1) 100%, rgba(252, 176, 69, 1) 100%);
+         }
+
+ #undo button{
+            margin-left: 30px;
+            width: 120px;
+            height: 80px;
+            padding: auto;
+            border:black 2px solid;
+            border-radius: 90px;
+            font-size: 20px ;
+          }
+          #undo button:hover{
+            background-color: #30bcf3;
+             zoom: calc(1.1);
+          }
+        
+   
+            .FAQ{
+
+  max-width: 800px;
+  margin: 0 auto;
+  direction: rtl;
+  margin-top: 60px;
+}
+
+.packge {
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.question {
+  width: 100%;
+  padding: 15px;
+  text-align: right;
+  background-color: #f8f9fa;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+ 
+}
+
+.question::after {
+  content: '+';
+  font-size: 20px;
+  transition: transform 0.3s;
+}
+
+.question.active::after {
+  content: '-';
+}
+
+.question:hover {
+  background-color: #e9ecef;
+}
+
+.answer {
+  padding: 0 15px;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-out, padding 0.3s ease;
+  background-color: white;
+}
+
+.answer.show {
+  padding: 15px;
+  max-height: 500px;
+}
+  #footer{
+            display: flex;
+            float: left;
+            width: 1503px;
+         font-size: 16px;
+         font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+         color: #4a8585;
+            height: 200px;
+            background-color: white;
+            margin-top: 150px;
+            margin-left: 0px;
+            margin-right: 0px; 
+        }
+        #footer img{
+              width: 200px;
+              margin-left: 940px ; 
+                }
+
+    </style>
+</head>
+<body>
+       <div id="undo"><a href="another.html"><button>BACK</button></a></div>
+        <!--body-->
+    
+        <div class="FAQ">
+                <!--q1-->
+  <div class="packge">
+    <button class="question">ما هي التحضيرات المطلوبة قبل سحب الدم؟</button>
+    <div class="answer">
+      <p>- الصيام 8-12 ساعة لتحاليل السكر والكوليسترول (حسب نوع الفحص).</p>
+      <p>- شرب الماء مسموح به.</p>
+      <p>- تجنب الدهون والكافيين قبل الفحص بساعات.</p>
+      <p>- إبلاغ الفني بأي أدوية تتناولها.</p>
+    </div>
+  </div>
+<!--q2-->
+  <div class="packge">
+    <button class="question">كم تستغرق نتائج التحاليل؟</button>
+    <div class="answer">
+      <p>- التحاليل الروتينية (CBC، السكر): 2-24 ساعة.</p>
+      <p>- التحاليل المتخصصة (الهرمونات، المناعة): 2-7 أيام.</p>
+      <p>- بعض الفحوصات الطارئة تُظهر النتائج خلال ساعة.</p>
+    </div>
+  </div>
+   <!--q3-->
+   <div class="packge">
+    <button class="question">  ماذا لو نسيت الصيام وقمت بالأكل قبل الفحص؟ </button>
+    <div class="answer">
+    <p>- أخبر الفني فورًا، فقد نستطيع تعديل نوع التحليل.  </p>
+    <p>- بعض الفحوصات تصبح غير دقيقة بعد الأكل (مثل السكر والدهون).</p>
+    </div>
+  </div>
+
+ <!--q4-->
+   <div class="packge">
+    <button class="question"> ماذا يعني إذا ظهرت كدمة مكان السحب؟  </button>
+    <div class="answer">
+      <p>- هذا طبيعي ويحدث أحيانًا بسبب حساسية الأوعية الدموية.  </p>
+      <p>  - ضع كمادة باردة في أول يوم ثم دافئة بعد ذلك.</p>
+    </div>
+  </div>
+     <!--q5-->
+   <div class="packge">
+    <button class="question"> كيف أستلم نتائجي؟ </button>
+    <div class="answer">
+   <p>  - عبر موقعنا الإلكتروني </p>
+   <p> - الاستلام ورقي من المختبر </p>
+    </div>
+  </div>
+  <!--q6-->
+   <div class="packge">
+    <button class="question"> هل يمكن فحص الدم في المنزل؟  </button>
+    <div class="answer">
+    <p>نعم، لدينا هذه الخدمه</p>
+    <a href="houseCalls.html">اضغط هنا للذهاب إلى هذه الخدمه</a>
+    </div>
+  </div>
+
+</div>
+<!--JAVASCRIPT-->
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const faqQuestions = document.querySelectorAll('.question');
+  
+  faqQuestions.forEach(question => {
+    question.addEventListener('click', function() {
+      this.classList.toggle('active');
+      
+     const answer = this.nextElementSibling;
+      
+      if (answer.classList.contains('show')) {
+        answer.classList.remove('show');
+      } else {
+       
+        document.querySelectorAll('.answer.show').forEach(openAnswer => {
+          openAnswer.classList.remove('show');
+          openAnswer.previousElementSibling.classList.remove('active');
+        });
+        answer.classList.add('show');
+      }
+    });
+  });
+});
+</script>
+ <!--footer-->
+  <div id="footer">
+         <pre>
+
+
+            lab number:07 7581 8385
+
+               Our Location :
+           - Amman-Jawa St. 
+           - Next to Al Rahman Clinics.
+         </pre>
+         <img src="imgs/logo.jpg">
+     </div>
+</body>
+</html>

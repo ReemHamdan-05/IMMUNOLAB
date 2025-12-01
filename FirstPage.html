@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>IMMUNOLAB-Home</title>
+    <style> 
+        body  {  
+            background-image: url(imgs/DNA4K.jpg);
+            background-size: 100%;
+            background-repeat: no-repeat;
+            background-position: center;
+            background-attachment: fixed;
+                }
+ 
+        .header {
+            display: flex;
+            align-items: center;
+            background-color: white;
+            padding: 10px;
+            border-radius: 30px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+
+        }
+
+        #logo {
+            width: 100px;
+            height: auto;
+        }
+        .links {
+            display: flex;
+            gap: 1px;
+            list-style: none;
+            padding: 0;
+            margin-left: 90px;
+        }
+
+        .links a {
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 5px 10px;
+            border-radius: 5px;
+    
+        }
+
+        .links a:hover {
+            color: rgb(39, 142, 206);
+            zoom: calc(1.2);
+        }
+        
+       
+        button{                  
+            margin-left: 30px;
+            border:none;
+            outline: none;
+            background-color: white;
+            font-size: 16px;
+             font-weight: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            margin-top:4px;
+            margin-left: 40px;
+
+        }
+            button::after {
+            content: " ✔";
+            color: rgb(39, 142, 206);
+            font-size: 13px;
+        }                        
+        .links a::after {
+            content: " ✔";
+            color: rgb(39, 142, 206);
+            font-size: 13px;
+        }
+
+        #login {
+            text-decoration: none;
+    border:2px solid black;
+    float: right;
+   margin-left: 450px;
+    color:black;
+    font-size: larger;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+     border-radius: 20px;
+     padding:13px;
+     padding-left: 20px;
+     padding-right: 20px;
+        }
+
+        #login:hover {
+            background-color: rgb(124, 187, 226);
+               
+        }
+         h2{
+            margin-left: 460px;
+            font-size: 60px;
+
+         }
+        .packge{
+            margin:90px;
+            margin-top:20px;
+            margin-bottom: 25px;
+            align-items: center;
+           width: 900px;
+           height: 70px;
+             display: flex;
+             float: left;
+             margin-left:250px;
+             padding-right:60px;
+             padding-bottom: 40px;
+             gap:2px;
+        }
+        .group a{
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+      font-size: 30px;
+       padding:20px;
+        text-align: center;
+        text-decoration: none;
+        color: black;
+         
+   
+        }
+        .group{
+            
+            border:solid 3px black ;
+            background-color: white;
+            border-radius: 14px;
+            margin:17px;
+             gap:40px;
+
+            
+        }
+        .group img{
+            width:80px;
+            margin-left:60px
+        }
+        .group a:hover{
+             color:#4a8585;
+    text-decoration: underline;
+        }
+           #welcome{
+            display: flex;
+            float: left;
+        
+           }
+        #photolab{
+            width: 600px;
+            height: 500px;
+            border:4px solid  #4a8585;
+            border-radius: 20px;
+            margin-top:30px;
+            
+        }
+       
+        #textandp{
+            margin-left: 100px;
+            margin-top:40px;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-size: 40px;
+        
+        }
+         h3{
+            margin-left: 1px;
+            margin-top:40px;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-size: 45px;
+            font-weight: bolder;
+            white-space: nowrap;
+        }
+       #paragragh{
+        border:black 5px;
+        margin-top: 70px;
+ font-family: Georgia, 'Times New Roman', Times, serif;
+   font-size:  30px;
+   font-weight: bold;
+   margin-left: 0.5px;
+   
+   
+       }
+
+       #hh3{margin-left: 550px;
+         margin-bottom: 60px;}
+       #الفحوصات{
+        margin-top:650px;
+       }
+        #footer{
+            display: flex;
+            float: left;
+            width: 1503px;
+         font-size: 16px;
+         font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+         color: #4a8585;
+            height: 200px;
+            background-color: white;
+            margin-top: 150px;
+            margin-left: 0px;
+            margin-right: 0px; 
+        }
+        #footer img{
+              width: 200px;
+              margin-left: 940px ; 
+                }
+        .group:hover{
+            transform:scale(1.2);
+             
+        }
+        .lastg{
+            margin-left: 350px
+        }
+
+          .loading-screen {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+        }
+         .loading-screen img{
+            width: 300px;
+            animation: wave 5s  ease-in-out infinite;
+            transform-origin: center;
+         }
+         @keyframes wave {
+            0%, 100% { 
+                transform: scale(1) rotate(0deg); 
+            }
+            25% { 
+                transform: scale(1.15) ; /* تكبير + دوران بسيط */
+            }
+            50% { 
+                transform: scale(1) rotate(-2deg); 
+            }
+            75% { 
+                transform: scale(1.05) rotate(2deg); 
+            } }
+          
+
+            .dropdown {
+            position: relative;
+            width: 200px;
+        }
+        
+        .dropbtn {
+            padding: 20px;
+            border: none;
+           outline:none;
+            cursor: pointer;
+            width: 100%;
+            text-align: right;
+            font-size: 16px;}
+        
+        .dropbtn::after {
+            content: "▼";
+            float: left;
+            margin-left: 10px;
+        
+        }
+        
+        .dropdown.active .dropbtn::after {
+            transform: rotate(180deg);
+        }
+        
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background: #fff;
+            width: 100%;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+            border-radius: 5px;
+            z-index: 1;
+            margin-top: 5px;
+        }
+        
+        .dropdown-content a {
+            display: block;
+            padding: 12px;
+            text-decoration: none;
+            color: #333;
+            transition:  0.3s;
+        }
+        
+        .dropdown-content a:hover {
+            background: #e9f7fe;
+        }
+        
+        .dropdown.active .dropdown-content {
+            display: block;
+        }
+      
+    </style>
+
+  
+</head>
+
+<body>
+    
+    <!--the head-->
+    <div class="header">
+        <img id="logo" src="imgs/logo.jpg">
+        <ul class="links">
+            <li><a class="ull" href="FirstPage.html">Home</a></li>
+             <div class="dropdown" id="aboutDropdown">
+            <button class="droptn">About Us ▼</button>
+            <div class="dropdown-content">
+                <a class="ull active" href="AboutUs.html">Who We Are</a>
+               <a class="ull active" href="weDO.html">Lab Equipment</a>
+                </div></div>
+            <li><a class="ull" href="Services.html">Services</a></li>
+            <li><a class="ull" href="contact.html">Contact Us</a></li>
+            <li><a class="ull" href="Loacation.html">location</a></li>
+             <li><a class="ull" href="another.html">Another</a></li>
+        </ul>
+        
+
+
+        <!--log IN-->
+        <a  class="ull" target="_blank" href="login.html" id="login">LogIn</a>
+    </div>
+    
+
+ <!--loading-->   
+     <div id="loading" class="loading-screen" style="display: none;">
+      <img src="imgs/logo.jpg">
+    </div>
+           <!--drop1-->
+  <script>
+        const dropdown = document.getElementById("aboutDropdown");
+        dropdown.addEventListener("click", function() {
+            this.classList.toggle("active");
+        });
+        document.addEventListener("click", function(e) {
+            if (!dropdown.contains(e.target)) { 
+                dropdown.classList.remove("active");
+            }
+        });
+    </script>
+
+      
+           <!---->
+    <script>
+        document.querySelectorAll('.ull').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault(); 
+                const targetUrl = this.getAttribute('href');
+                
+                document.getElementById('loading').style.display = 'flex';
+                
+                setTimeout(() =>  {
+                    window.location.href = targetUrl;
+                }, 1000);
+            });
+        });
+    </script>
+    <!--body-->
+        <!--ترحيبي-->
+      <div id="welcome">
+  <img id ="photolab" src="imgs/photolab.jpg">
+  <div id="textandp">
+  <h3>Welcome to IMMUNOLAB</h3>
+  
+  <pre id="paragragh">At IMMUNOLAB, we are dedicated 
+to delivering precision and excellence 
+in diagnostic healthcare services right here in 
+Amman,Jordan. Our state-of-the-art 
+ medical laboratory is committed to providing 
+ accurate,reliable, and timely test results,
+ensuring your health is in the best hands.</pre></div>
+</div>
+      
+    <!--الفحوصات-->
+    <div id="الفحوصات">
+        <h2>أنواع الفحوصات بين يديك</h2>
+        <h3 id="hh3">((الفحوصات الشامله))</h3>
+        <div class="packge"><!--group 1-->
+     <div class="group">
+         <img style="margin-left: 100px;" src="imgs/tired.jpg">
+         <br><a target="_blank" href="tired.html">فحوصات التعب و الإرهاق</a></div>
+     <div class="group">
+         <img src="imgs/سمنه.jpg">
+         <br><a  target="_blank" href="obesity.html">فحوصات السمنة</a></div>
+     <div class="group">
+         <img style="margin-left: 110px;" src="imgs/السكري.jpg">
+         <br><a  target="_blank" href="diabetes.html">فحوصات مرضى السكري</a></div>
+      </div>
+
+      <div class="packge"  style="width:70%"><!--group 2-->
+     <div class="group">
+        <img style="margin-left: 85px;" src="imgs/hear loss.jpg">
+        <br><a  target="_blank" href="hair.html">فحوصات تساقط الشعر</a></div>
+     <div class="group">
+        <img style="margin-left: 100px;" src="imgs/الضفط.jpg"> 
+        <br><a  target="_blank" href="hypertension.html">فحوصات مرضى الضغط</a></div>
+      <div class="group">
+         <img style="margin-left: 100px;" src="imgs/bons.jpg">
+         <br><a  target="_blank" href="bones.html">فحوصات العظام و المفاصل</a></div>
+      </div>
+      <div  class="packge lastg" style="width:70%"><!--group 3-->
+       <div class="group">
+         <img style="margin-left: 10px;" src="imgs/blood.jpg">
+         <br><a  target="_blank" href="blood.html">فقر الدم</a></div>
+        <div class="group">
+            <a  target="_blank" href="men.html"> فحوصات النضارة (الرجال) </a></div>
+         <div class="group">
+            <a  target="_blank" href="women.html">فحوصات النضارة (النساء)</a></div>
+     </div>
+</div>
+
+     <br>
+     <div id="footer">
+         <pre>
+
+
+            lab number:07 7581 8385
+
+               Our Location :
+           - Amman-Jawa St. 
+           - Next to Al Rahman Clinics.
+         </pre>
+         <img src="imgs/logo.jpg">
+     </div>
+</html>

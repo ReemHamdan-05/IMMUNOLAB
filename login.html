@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Log In</title>
+    <style>
+         body{
+        background-image: linear-gradient(rgba(255, 255, 255, 0.3),
+     rgba(255, 255, 255, 0.3)), url(imgs/lab.jpg);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-attachment: fixed;
+        background-size: cover;}
+        #fieldset{
+            border-radius: 8px;
+            background-color: hsla(207, 46%, 78%, 0.5);
+            padding: 20px;
+            border: 2px solid  rgb(85, 85, 205) ;
+            width: 600px;
+            margin-left: 400px;
+            margin-top: 100px;
+
+        }
+        #imglogo{
+            width: 30px;
+            height: 30px;
+            padding-right: 3px;
+            padding-bottom: 7px;
+         
+        }
+        #legend{
+            text-transform: capitalize;
+            color: black;
+            text-decoration: solid;
+            font-style: normal;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        .label{
+            text-decoration: solid;
+            color: black;
+            text-transform: capitalize;
+            font-style: normal;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+        }
+        .input:hover{
+            size: 50px;
+            border-color: blue;
+
+        }
+        .button{
+            text-transform: capitalize;
+            color: black;
+            border-color: blue;
+            border-radius: 8px;
+        }
+        .btn:hover{
+            background-color: cadetblue;
+
+        }
+          #undo button{
+            margin-left: 30px;
+            width: 120px;
+            height: 80px;
+            padding: auto;
+            border:black 2px solid;
+            border-radius: 90px;
+            font-size: 20px ;
+          }
+          #undo button:hover{
+            background-color: #30bcf3;
+             zoom: calc(1.1);
+          }
+    </style>
+</head>
+<body>
+    <div id="undo"><a href="FirstPage.html"><button>BACK</button></a></div>
+
+    <form> 
+        <fieldset id="fieldset"> 
+            <legend id="legend"> LogIn</legend>
+        <label class="label"> Patient's Name:</label>
+        <input class="input" type="text" required><br> <br>
+        <label class="label" > password:</label>
+        <input  required placeholder="write the password,no more 15 digits" size="30" maxlength="15" type="password" class="input"> <br><br>
+        <label class="label" > Gender:</label>
+         <input type="radio" name="kk">
+        <label class="label"> Male</label>
+        <input type="radio" name="kk">
+        <label class="label"> Female</label>
+       <br><br>
+       <label class="label" > email: </label>
+       <input type="email" placeholder="write your email or phone number please " size="35"><br><br>
+       <label class="label"> Age:</label>
+       <input type="number">
+       <label class="label"> Phone Number:</label>
+       <input type="tel"> <br><br>
+       <input  class="button btn" type="submit"> 
+       <input class="button btn" type="reset">
+       
+
+
+    </fieldset></form>
+</body>
+</html>
